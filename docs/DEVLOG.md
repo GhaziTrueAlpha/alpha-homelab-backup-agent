@@ -6,3 +6,6 @@
 ## v0.4.0 — 2020-05-24
 - document backup-agent: add atomic journal append and confined undo application implementation notes in DEVLOG
 
+## v0.7.0 — 2021-08-14
+- document backup-agent: add snapshot verification for missing, changed, and extra files implementation...
+

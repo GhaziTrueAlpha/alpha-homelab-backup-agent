@@ -4,13 +4,15 @@
 
 **Stack:** Agentic AI
 
-**Status:** v0.4.0 development checkpoint (2020-05-24)
+**Status:** v0.7.0 development checkpoint (2021-08-14)
 
 ## Recent checkpoints
-- v0.1.0 (2020-01-14): backup-agent: scaffold manifest-loading CLI that prints job summary
 - v0.2.0 (2020-01-26): prepare backup-agent: add manifest validation, path confinement, and exclude matching policy...
 - v0.3.0 (2020-05-18): backup-agent: add manifest validation, path confinement, and exclude matching policy
 - v0.4.0 (2020-05-24): document backup-agent: add atomic journal append and confined undo application implementation notes in DEVLOG
+- v0.5.0 (2021-05-12): backup-agent: add atomic journal append and confined undo application
+- v0.6.0 (2021-08-09): backup-agent: add checksummed snapshot tool copying configured sources
+- v0.7.0 (2021-08-14): document backup-agent: add snapshot verification for missing, changed, and extra files implementation...
 
 ## Next milestone
-- v0.5.0: backup-agent: add atomic journal append and confined undo application
+- v0.9.0: backup-agent: add snapshot verification for missing, changed, and extra files
