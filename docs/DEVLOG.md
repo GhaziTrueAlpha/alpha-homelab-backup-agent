@@ -9,3 +9,6 @@
 ## v0.7.0 — 2021-08-14
 - document backup-agent: add snapshot verification for missing, changed, and extra files implementation...
 
+## v0.8.0 — 2021-08-21
+- record backup-agent: add snapshot verification for missing, changed, and extra files implementation notes...
+
