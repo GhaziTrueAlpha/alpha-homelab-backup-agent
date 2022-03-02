@@ -12,3 +12,6 @@
 ## v0.8.0 — 2021-08-21
 - record backup-agent: add snapshot verification for missing, changed, and extra files implementation notes...
 
+## v0.11.0 — 2022-03-02
+- summarize backup-agent: add tool registry with descriptions and unified dispatch implementation notes in...
+
