@@ -15,3 +15,6 @@
 ## v0.11.0 — 2022-03-02
 - summarize backup-agent: add tool registry with descriptions and unified dispatch implementation notes in...
 
+## v0.13.0 — 2024-03-23
+- capture backup-agent: add bounded planner loop with dry-run events and journaled tool calls implementation...
+
