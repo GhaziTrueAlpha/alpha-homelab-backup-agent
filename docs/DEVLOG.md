@@ -18,3 +18,6 @@
 ## v0.13.0 — 2024-03-23
 - capture backup-agent: add bounded planner loop with dry-run events and journaled tool calls implementation...
 
+## v0.14.0 — 2024-03-28
+- polish backup-agent: add bounded planner loop with dry-run events and journaled tool calls implementation...
+
