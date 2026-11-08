@@ -2,6 +2,10 @@ from .journal import Journal
 from .tools import build_registry
 
 
+class PlannerError(RuntimeError):
+    pass
+
+
 class BackupPlanner:
     def __init__(self, manifest, dry_run=True, registry=None, journal=None, emit=None):
         self.manifest = manifest
@@ -33,6 +37,10 @@ class BackupPlanner:
                 continue
             result = self.registry.call(name, **args)
             undo = result.pop("undo", [])
+            if name == "verify" and not result.get("ok", False):
+                self.journal.append(name, args, result, undo)
+                self._record(name, args, result)
+                raise PlannerError(f"verification failed for snapshot {sid}")
             if name == "prune" and not result.get("removed"):
                 self._record(name, args, result)
                 continue
