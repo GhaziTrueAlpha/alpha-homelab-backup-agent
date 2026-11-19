@@ -4,15 +4,15 @@
 
 **Stack:** Agentic AI
 
-**Status:** v0.14.0 development checkpoint (2024-03-28)
+**Status:** v0.19.0 development checkpoint (2026-11-19)
 
 ## Recent checkpoints
-- v0.9.0 (2021-09-22): backup-agent: add snapshot verification for missing, changed, and extra files
-- v0.10.0 (2022-02-27): backup-agent: add reversible retention pruning into trash with rollback-on-error
-- v0.11.0 (2022-03-02): summarize backup-agent: add tool registry with descriptions and unified dispatch implementation notes in...
-- v0.12.0 (2024-03-21): backup-agent: add tool registry with descriptions and unified dispatch
-- v0.13.0 (2024-03-23): capture backup-agent: add bounded planner loop with dry-run events and journaled tool calls implementation...
 - v0.14.0 (2024-03-28): polish backup-agent: add bounded planner loop with dry-run events and journaled tool calls implementation...
+- v0.15.0 (2026-05-23): backup-agent: add bounded planner loop with dry-run events and journaled tool calls
+- v0.16.0 (2026-09-06): backup-agent: wire dry-run, execute, and rollback modes into the CLI
+- v0.17.0 (2026-10-26): backup-agent: add tool-level tests for policy, snapshots, verify, and prune
+- v0.18.0 (2026-11-08): backup-agent: abort planning on failed verification and test rollback semantics
+- v0.19.0 (2026-11-19): refine backup-agent: finalize rollback without sources, JSON summary, and CLI flow tests implementation...
 
 ## Next milestone
-- v0.15.0: backup-agent: add bounded planner loop with dry-run events and journaled tool calls
+- v1.0.0: backup-agent: finalize rollback without sources, JSON summary, and CLI flow tests

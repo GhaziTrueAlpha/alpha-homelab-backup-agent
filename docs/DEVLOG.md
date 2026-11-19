@@ -21,3 +21,6 @@
 ## v0.14.0 — 2024-03-28
 - polish backup-agent: add bounded planner loop with dry-run events and journaled tool calls implementation...
 
+## v0.19.0 — 2026-11-19
+- refine backup-agent: finalize rollback without sources, JSON summary, and CLI flow tests implementation...
+
